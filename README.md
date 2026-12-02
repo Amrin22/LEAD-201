@@ -1,7 +1,5 @@
 # The Climb: Cleared for Altitude · LEAD-201
 
-**Live course:** https://amrin22.github.io/LEAD-201/
-
 A 26-slide branching leadership course on John C. Maxwell's *5 Levels of Leadership*, coached by Dr. Dwight Riddick II. Built as a self-contained HTML5 player in the style of Articulate Storyline 360.
 
 **Play it:** open `index.html` (works offline, no server needed) or visit the GitHub Pages link for this repo.
