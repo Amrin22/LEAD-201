@@ -2,7 +2,7 @@
 
 A 26-slide branching leadership course on John C. Maxwell's *5 Levels of Leadership*, coached by Dr. Dwight Riddick II. Built as a self-contained HTML5 player in the style of Articulate Storyline 360.
 
-**Play it:** open `index.html` (works offline, no server needed) or visit the GitHub Pages link for this repo.
+**Play it:** open https://tolulope-pedro.github.io/LEAD/
 
 ## What's inside
 - Five branching decisions with rewind. The crew remembers each final choice, and D5 only unlocks a successor the learner actually developed.
